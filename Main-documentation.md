@@ -83,6 +83,9 @@ Pause system operations with a shutoff switch.
 **Invoice Release:**
 * Payments held in escrow are released when predefined conditions are satisfied.
 
+![](blob:https://imgur.com/b916abc2-744f-4098-9caf-1bf9258fada5)
+
+
 # Phase 2: User-Enabling Functions
 
 **Objectives:**
@@ -112,6 +115,8 @@ Introduce user-centric features and advanced marketplace functionalities to expa
 * Set individual hold periods for invoice creators.
 * Implement shutoff and emergency circuit breakers.
 
+![](https://i.imgur.com/8o83HUb.png)
+
 # Phase 3: Advanced Features and Scalability
 
 **Objectives:**
@@ -134,6 +139,8 @@ Allow creators to define custom terms and conditions for invoices.
 
 4. Failed Transaction Disposal:
 Handle stalled transactions to prevent wallet clogging.
+
+![](https://i.imgur.com/sgq7rSI.png)
 
 # Key Business Rules and Functional Details
 
