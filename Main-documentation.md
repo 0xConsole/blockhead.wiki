@@ -83,7 +83,7 @@ Pause system operations with a shutoff switch.
 **Invoice Release:**
 * Payments held in escrow are released when predefined conditions are satisfied.
 
-![](blob:https://i.imgur.com/2yrUirv.png)
+![](https://i.imgur.com/2yrUirv.png)
 
 
 # Phase 2: User-Enabling Functions
